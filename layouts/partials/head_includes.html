@@ -90,5 +90,5 @@ if ((host === window.location.host) && (window.location.protocol !== 'https:')) 
 
 <!-- Compiled from SCSS -->
 {{ $sass := resources.Get "styles/main.scss" }}
-{{ $style := $sass | resources.ToCSS }}
+{{ $style := $sass | css.Sass (dict "transpiler" "dartsass" "silenceDeprecations" (slice "import")) }}
 <link rel="stylesheet" href="{{ $style.Permalink }}">
