@@ -1,29 +1,29 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Angular on Joan Perals — UX Developer</title>
-    <link>/tags/angular/</link>
-    <description>Recent content in Angular on Joan Perals — UX Developer</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language><atom:link href="/tags/angular/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>/jobs/2012-2019-ixds/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/jobs/2012-2019-ixds/</guid>
-      <description>In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.</description>
-    </item>
-    
-    <item>
-      <title>Doodlescript</title>
-      <link>/projects/doodlescript/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/projects/doodlescript/</guid>
-      <description>How would computer programming look like if we could reinvent it now from the ground up?
-With this project I wanted to radically question the way we program.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Angular on Joan Perals — UX Developer</title>
+		<link>https://example.org/tags/angular/</link>
+		<description>Recent content in Angular on Joan Perals — UX Developer</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="https://example.org/tags/angular/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://example.org/jobs/2012-2019-ixds/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/jobs/2012-2019-ixds/</guid>
+				<description>&lt;p&gt;In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Doodlescript</title>
+				<link>https://example.org/projects/doodlescript/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/projects/doodlescript/</guid>
+				<description>&lt;p&gt;How would computer programming look like if we could reinvent it now from the ground up?&lt;/p&gt;&#xA;&lt;p&gt;With this project I wanted to &lt;em&gt;radically question the way we program&lt;/em&gt;. Why do we type code at all? Maybe we could just use visual symbols. And then maybe we could even write programs by just doodling manual sketches that the computer would interpret and run for us —after all, computers should be getting smart enough to be able to interpret human language instead of the other way around.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

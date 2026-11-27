@@ -1,50 +1,45 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Git on Joan Perals — UX Developer</title>
-    <link>/tags/git/</link>
-    <description>Recent content in Git on Joan Perals — UX Developer</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Thu, 29 Aug 2019 07:47:22 +0000</lastBuildDate><atom:link href="/tags/git/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Push current Git branch with `git push -u origin HEAD`</title>
-      <link>/posts/69/</link>
-      <pubDate>Thu, 29 Aug 2019 07:47:22 +0000</pubDate>
-      
-      <guid>/posts/69/</guid>
-      <description>If you try to do just git push a Git branch that is new and not in the remote yet, you get this message, which suggests that you need some extra arguments:</description>
-    </item>
-    
-    <item>
-      <title>Stage specific lines with `git add -p`</title>
-      <link>/posts/67/</link>
-      <pubDate>Sun, 18 Aug 2019 21:36:15 +0000</pubDate>
-      
-      <guid>/posts/67/</guid>
-      <description>For example:
-git add -p my-file.jswill start an interactive prompt that will show every hunk (block of changed lines) in the file and ask if you want to stage it or not (among other options).</description>
-    </item>
-    
-    <item>
-      <title>It is possible to cherry-pick from another Git repository</title>
-      <link>/posts/16/</link>
-      <pubDate>Wed, 01 Aug 2018 19:50:23 +0000</pubDate>
-      
-      <guid>/posts/16/</guid>
-      <description>Just that the other repository needs to be set as a remote.
-See https://stackoverflow.com/questions/5120038/is-it-possible-to-cherry-pick-a-commit-from-another-git-repository</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>/jobs/2010-2012-cm/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/jobs/2010-2012-cm/</guid>
-      <description>Content Mind was a small Barcelona-based startup behind a health information portal (Nos Cuidamos).
-I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Git on Joan Perals — UX Developer</title>
+		<link>https://example.org/tags/git/</link>
+		<description>Recent content in Git on Joan Perals — UX Developer</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 29 Aug 2019 07:47:22 +0000</lastBuildDate>
+		
+			<atom:link href="https://example.org/tags/git/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Push current Git branch with `git push -u origin HEAD`</title>
+				<link>https://example.org/posts/69/</link>
+				<pubDate>Thu, 29 Aug 2019 07:47:22 +0000</pubDate>
+				<guid>https://example.org/posts/69/</guid>
+				<description>&lt;p&gt;If you try to do just &lt;code&gt;git push&lt;/code&gt; a Git branch that is new and not in the remote yet, you get this message, which suggests that you need some extra arguments:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Stage specific lines with `git add -p`</title>
+				<link>https://example.org/posts/67/</link>
+				<pubDate>Sun, 18 Aug 2019 21:36:15 +0000</pubDate>
+				<guid>https://example.org/posts/67/</guid>
+				<description>&lt;p&gt;For example:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;git add -p my-file.js&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;will start an interactive prompt that will show every hunk (block of changed lines) in the file and ask if you want to stage it or not (among other options).&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>It is possible to cherry-pick from another Git repository</title>
+				<link>https://example.org/posts/16/</link>
+				<pubDate>Wed, 01 Aug 2018 19:50:23 +0000</pubDate>
+				<guid>https://example.org/posts/16/</guid>
+				<description>&lt;p&gt;Just that the other repository needs to be set as a remote.&lt;/p&gt;&#xA;&lt;p&gt;See &lt;a href=&#34;https://stackoverflow.com/questions/5120038/is-it-possible-to-cherry-pick-a-commit-from-another-git-repository&#34;&gt;https://stackoverflow.com/questions/5120038/is-it-possible-to-cherry-pick-a-commit-from-another-git-repository&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>https://example.org/jobs/2010-2012-cm/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/jobs/2010-2012-cm/</guid>
+				<description>&lt;p&gt;Content Mind was a small Barcelona-based startup behind a health information portal (&lt;i&gt;Nos Cuidamos&lt;/i&gt;).&lt;/p&gt;&#xA;&lt;p&gt;I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

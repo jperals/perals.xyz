@@ -1,117 +1,87 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>JavaScript on Joan Perals — UX Developer</title>
-    <link>/tags/javascript/</link>
-    <description>Recent content in JavaScript on Joan Perals — UX Developer</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language>
-    <lastBuildDate>Wed, 18 Nov 2020 22:29:14 +0000</lastBuildDate><atom:link href="/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Importing blog posts from Django to Hugo</title>
-      <link>/posts/68/</link>
-      <pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-      
-      <guid>/posts/68/</guid>
-      <description>Last year I started a sort of basic Dango-based sort of simple blog just to jot down small software-related learnings in Markdown.</description>
-    </item>
-    
-    <item>
-      <title>Functions can be overriden by declaring them more than once in JavaScript</title>
-      <link>/posts/75/</link>
-      <pubDate>Sat, 18 Jan 2020 14:19:47 +0000</pubDate>
-      
-      <guid>/posts/75/</guid>
-      <description>Example:
-function f() { return 1 } function f() { return 2 } f() // Result: 2 Declaring functions by declaring const instead prevents this by raising an error:</description>
-    </item>
-    
-    <item>
-      <title>JavaScript&#39;s `Array.prototype.sort` sorts numbers as if they were strings</title>
-      <link>/posts/74/</link>
-      <pubDate>Sat, 30 Nov 2019 17:36:58 +0000</pubDate>
-      
-      <guid>/posts/74/</guid>
-      <description>This:
-[1, 2, 3, 10].sort() outputs this:
-[1, 10, 2, 3] because apparently, elements are converted to strings before comparing them.</description>
-    </item>
-    
-    <item>
-      <title>`getElementsByTagName` is much faster than `querySelectorAll`</title>
-      <link>/posts/70/</link>
-      <pubDate>Sun, 24 Nov 2019 17:19:49 +0000</pubDate>
-      
-      <guid>/posts/70/</guid>
-      <description>According to the section What is a Pattern? of the book Learning JavaScript Design Patterns by Addi Osmani: https://addyosmani.com/resources/essentialjsdesignpatterns/book/#whatisapattern
-So, if selecting by class, this</description>
-    </item>
-    
-    <item>
-      <title>Return a resolved promise with `Promise.resolve`</title>
-      <link>/posts/73/</link>
-      <pubDate>Sun, 24 Nov 2019 17:15:27 +0000</pubDate>
-      
-      <guid>/posts/73/</guid>
-      <description>When I wanted to return a promise which is already resolved, I used to do this:
-return new Promise(resolve =&amp;gt; resolve(value)) But it can be done in a simpler way like this:</description>
-    </item>
-    
-    <item>
-      <title>`Math.max` and `Math.min` accept more than two arguments</title>
-      <link>/posts/65/</link>
-      <pubDate>Wed, 24 Jul 2019 19:49:21 +0000</pubDate>
-      
-      <guid>/posts/65/</guid>
-      <description>For example:
-Math.max(1, 3, 2);// Output: 3Also this will work:
-const array = [1,3,2];Math.max(...array);// Output: 3See the Mozilla docs:</description>
-    </item>
-    
-    <item>
-      <title>In JavaScript, a plus symbol (`&#43;`) in front of a variable casts it to a number</title>
-      <link>/posts/63/</link>
-      <pubDate>Wed, 08 May 2019 09:24:46 +0000</pubDate>
-      
-      <guid>/posts/63/</guid>
-      <description>For example, +&amp;quot;1&amp;quot; returns 1.
-If the value can&amp;rsquo;t be converted to number type, it will return NaN.
-For example , +&amp;quot;a&amp;quot; or +{} return NaN.</description>
-    </item>
-    
-    <item>
-      <title>You can add CSS to console logs</title>
-      <link>/posts/62/</link>
-      <pubDate>Fri, 07 Dec 2018 09:47:54 +0000</pubDate>
-      
-      <guid>/posts/62/</guid>
-      <description>By adding c% at the beginning of the string, and a second string argument with CSS rules.
-Example:
-console.log(&#39;%cmessage&#39;, &#39;color: green;line-height:40px&#39;)https://coderwall.</description>
-    </item>
-    
-    <item>
-      <title>You can set CSS variables with JavaScript</title>
-      <link>/posts/60/</link>
-      <pubDate>Thu, 15 Nov 2018 17:46:54 +0000</pubDate>
-      
-      <guid>/posts/60/</guid>
-      <description>JavaScript:
-DOMElement.style.setProperty(&amp;#39;--primary-color&amp;#39;, &amp;#39;yellow&amp;#39;) CSS:
-.my-element { background-color: var(--primary-color); } An article with more information:
-https://medium.com/@_bengarrison/accessing-and-modifying-css-variables-with-javascript-2ccb735bbff0</description>
-    </item>
-    
-    <item>
-      <title>`toLocaleString` formats numbers according to a given locale</title>
-      <link>/posts/24/</link>
-      <pubDate>Mon, 15 Oct 2018 11:36:00 +0000</pubDate>
-      
-      <guid>/posts/24/</guid>
-      <description>For example, this:
-(3500).toLocaleString()will return 3,500 if using the US English locale.
-https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>JavaScript on Joan Perals — UX Developer</title>
+		<link>https://example.org/tags/javascript/</link>
+		<description>Recent content in JavaScript on Joan Perals — UX Developer</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 18 Nov 2020 22:29:14 +0000</lastBuildDate>
+		
+			<atom:link href="https://example.org/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Importing blog posts from Django to Hugo</title>
+				<link>https://example.org/posts/68/</link>
+				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
+				<guid>https://example.org/posts/68/</guid>
+				<description>&lt;p&gt;Last year I started a sort of basic Dango-based sort of simple blog just to jot down small software-related learnings in Markdown. I hosted it on Heroku, which is free but sleeps after 30 minutes of inactivity. That&amp;rsquo;s OK for me as a user, but I would not want potential visitors to have to wait for the instance to wake up. At the same time, not sure it&amp;rsquo;s worth paying for Django hosting just for such a minor project.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Functions can be overriden by declaring them more than once in JavaScript</title>
+				<link>https://example.org/posts/75/</link>
+				<pubDate>Sat, 18 Jan 2020 14:19:47 +0000</pubDate>
+				<guid>https://example.org/posts/75/</guid>
+				<description>&lt;p&gt;Example:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;f&lt;/span&gt;() {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;f&lt;/span&gt;() {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;f&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// Result: 2&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Declaring functions by declaring &lt;code&gt;const&lt;/code&gt; instead prevents this by raising an error:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>JavaScript&#39;s `Array.prototype.sort` sorts numbers as if they were strings</title>
+				<link>https://example.org/posts/74/</link>
+				<pubDate>Sat, 30 Nov 2019 17:36:58 +0000</pubDate>
+				<guid>https://example.org/posts/74/</guid>
+				<description>&lt;p&gt;This:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;[&lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;].&lt;span style=&#34;color:#a6e22e&#34;&gt;sort&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;outputs this:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;[&lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;]&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;because apparently, elements are converted to strings before comparing them.&lt;/p&gt;&#xA;&lt;p&gt;To compare numbers correctly, we can use a compare function:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>`getElementsByTagName` is much faster than `querySelectorAll`</title>
+				<link>https://example.org/posts/70/</link>
+				<pubDate>Sun, 24 Nov 2019 17:19:49 +0000</pubDate>
+				<guid>https://example.org/posts/70/</guid>
+				<description>&lt;p&gt;According to the section &lt;em&gt;What is a Pattern?&lt;/em&gt; of the book &lt;em&gt;Learning JavaScript Design Patterns&lt;/em&gt; by Addi Osmani: &lt;a href=&#34;https://addyosmani.com/resources/essentialjsdesignpatterns/book/#whatisapattern&#34;&gt;https://addyosmani.com/resources/essentialjsdesignpatterns/book/#whatisapattern&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;So, &lt;em&gt;if&lt;/em&gt; selecting by class, this&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Return a resolved promise with `Promise.resolve`</title>
+				<link>https://example.org/posts/73/</link>
+				<pubDate>Sun, 24 Nov 2019 17:15:27 +0000</pubDate>
+				<guid>https://example.org/posts/73/</guid>
+				<description>&lt;p&gt;When I wanted to return a promise which is already resolved, I used to do this:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;new&lt;/span&gt; Promise(&lt;span style=&#34;color:#a6e22e&#34;&gt;resolve&lt;/span&gt; =&amp;gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;resolve&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;))&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But it can be done in a simpler way like this:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>`Math.max` and `Math.min` accept more than two arguments</title>
+				<link>https://example.org/posts/65/</link>
+				<pubDate>Wed, 24 Jul 2019 19:49:21 +0000</pubDate>
+				<guid>https://example.org/posts/65/</guid>
+				<description>&lt;p&gt;For example:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Math.max(1, 3, 2);&#xD;&#xA;// Output: 3&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Also this will work:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;const array = [1,3,2];&#xD;&#xA;Math.max(...array);&#xD;&#xA;// Output: 3&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;See the Mozilla docs:&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>In JavaScript, a plus symbol (`&#43;`) in front of a variable casts it to a number</title>
+				<link>https://example.org/posts/63/</link>
+				<pubDate>Wed, 08 May 2019 09:24:46 +0000</pubDate>
+				<guid>https://example.org/posts/63/</guid>
+				<description>&lt;p&gt;For example, &lt;code&gt;+&amp;quot;1&amp;quot;&lt;/code&gt; returns &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;If the value can&amp;rsquo;t be converted to number type, it will return &lt;code&gt;NaN&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;For example , &lt;code&gt;+&amp;quot;a&amp;quot;&lt;/code&gt; or &lt;code&gt;+{}&lt;/code&gt; return &lt;code&gt;NaN&lt;/code&gt;.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>You can add CSS to console logs</title>
+				<link>https://example.org/posts/62/</link>
+				<pubDate>Fri, 07 Dec 2018 09:47:54 +0000</pubDate>
+				<guid>https://example.org/posts/62/</guid>
+				<description>&lt;p&gt;By adding &lt;code&gt;c%&lt;/code&gt; at the beginning of the string, and a second string argument with CSS rules.&lt;/p&gt;&#xA;&lt;p&gt;Example:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;console.log(&amp;#39;%cmessage&amp;#39;, &amp;#39;color: green;line-height:40px&amp;#39;)&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;a href=&#34;https://coderwall.com/p/fskzdw/colorful-console-log&#34;&gt;https://coderwall.com/p/fskzdw/colorful-console-log&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>You can set CSS variables with JavaScript</title>
+				<link>https://example.org/posts/60/</link>
+				<pubDate>Thu, 15 Nov 2018 17:46:54 +0000</pubDate>
+				<guid>https://example.org/posts/60/</guid>
+				<description>&lt;p&gt;JavaScript:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;DOMElement&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;style&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;setProperty&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;--primary-color&amp;#39;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;yellow&amp;#39;&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;CSS:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;my-element&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;background-color&lt;/span&gt;: &lt;span style=&#34;color:#a6e22e&#34;&gt;var&lt;/span&gt;(&lt;span style=&#34;color:#f92672&#34;&gt;--&lt;/span&gt;primary&lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;color&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;An article with more information:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://medium.com/@_bengarrison/accessing-and-modifying-css-variables-with-javascript-2ccb735bbff0&#34;&gt;https://medium.com/@_bengarrison/accessing-and-modifying-css-variables-with-javascript-2ccb735bbff0&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>`toLocaleString` formats numbers according to a given locale</title>
+				<link>https://example.org/posts/24/</link>
+				<pubDate>Mon, 15 Oct 2018 11:36:00 +0000</pubDate>
+				<guid>https://example.org/posts/24/</guid>
+				<description>&lt;p&gt;For example, this:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;(3500).toLocaleString()&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;will return &lt;code&gt;3,500&lt;/code&gt; if using the US English locale.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString&#34;&gt;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

@@ -9,14 +9,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="no-referrer">
 
-<meta name="description" content="Apparently Heroku is not meant to host static content, but it is possible. One way is to use the PHP buildpack (and probably other buildpacks that include servers like Apache or nginx).">
+<meta name="description" content="Apparently Heroku is not meant to host static content, but it is possible. One way is to use the PHP buildpack (and probably other buildpacks that include servers like Apache or nginx). This approach requires to set a couple configuration files in place but still it was quite simple —and worked:">
 
-<meta property="og:title" content="Deploying a static site to Heroku" />
-<meta property="og:description" content="Apparently Heroku is not meant to host static content, but it is possible. One way is to use the PHP buildpack (and probably other buildpacks that include servers like Apache or nginx)." />
-<meta property="og:type" content="article" />
-<meta property="og:url" content="/posts/5/" />
-<meta property="article:published_time" content="2018-08-01T19:54:33+00:00" />
-<meta property="article:modified_time" content="2018-08-01T19:54:33+00:00" />
+<meta property="og:url" content="https://example.org/posts/5/">
+	<meta property="og:site_name" content="Joan Perals — UX Developer">
+	<meta property="og:title" content="Deploying a static site to Heroku">
+	<meta property="og:description" content="Apparently Heroku is not meant to host static content, but it is possible. One way is to use the PHP buildpack (and probably other buildpacks that include servers like Apache or nginx). This approach requires to set a couple configuration files in place but still it was quite simple —and worked:">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2018-08-01T19:54:33+00:00">
+		<meta property="article:modified_time" content="2018-08-01T19:54:33+00:00">
 
 
 <title>
@@ -25,7 +28,7 @@
      Deploying a static site to Heroku 
 
 </title>
-<link rel="canonical" href="/posts/5/">
+<link rel="canonical" href="https://example.org/posts/5/">
 
 
 
@@ -92,7 +95,7 @@
 
 
 
-<link rel="stylesheet" href="/styles/main.css">
+<link rel="stylesheet" href="https://example.org/styles/main.css">
 
 </head>
 
@@ -186,7 +189,7 @@
                 <a href="https://creativecommons.org/licenses/by/2.0/">
                     <i class="far fa-copyright"></i><span class="small">CC BY</span></a>
             </span>
-            <span>&nbsp;Joan Perals Tresserra, 2019</span>
+            <span>&nbsp;Joan Perals Tresserra, 2018 — 2026</span>
         </p>
         <p class="two-sides-row">
             <span>Made with love and <a href="https://gohugo.io">Hugo</a>.</span>
@@ -207,17 +210,6 @@
 <script type="text/javascript" src="/scripts/lightbox.js"></script>
 
 
-
-<script type="application/javascript">
-var doNotTrack = false;
-if (!doNotTrack) {
-	window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)};ga.l=+new Date;
-	ga('create', 'UA-7899353-3', 'auto');
-	
-	ga('send', 'pageview');
-}
-</script>
-<script async src='https://www.google-analytics.com/analytics.js'></script>
 
 
 

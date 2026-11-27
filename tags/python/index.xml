@@ -1,20 +1,22 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Python on Joan Perals — UX Developer</title>
-    <link>/tags/python/</link>
-    <description>Recent content in Python on Joan Perals — UX Developer</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <language>en-us</language><atom:link href="/tags/python/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>/jobs/2010-2012-cm/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>/jobs/2010-2012-cm/</guid>
-      <description>Content Mind was a small Barcelona-based startup behind a health information portal (Nos Cuidamos).
-I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.</description>
-    </item>
-    
-  </channel>
+	<channel>
+		<title>Python on Joan Perals — UX Developer</title>
+		<link>https://example.org/tags/python/</link>
+		<description>Recent content in Python on Joan Perals — UX Developer</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<atom:link href="https://example.org/tags/python/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>https://example.org/jobs/2010-2012-cm/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://example.org/jobs/2010-2012-cm/</guid>
+				<description>&lt;p&gt;Content Mind was a small Barcelona-based startup behind a health information portal (&lt;i&gt;Nos Cuidamos&lt;/i&gt;).&lt;/p&gt;&#xA;&lt;p&gt;I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
