@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>OpenOffice.org Basic on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/openoffice.org-basic/</link>
+		<link>https://perals.xyz/tags/openoffice.org-basic/</link>
 		<description>Recent content in OpenOffice.org Basic on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,12 +10,12 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/openoffice.org-basic/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/openoffice.org-basic/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2009-2010-abaden/</link>
+				<link>https://perals.xyz/jobs/2009-2010-abaden/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2009-2010-abaden/</guid>
+				<guid>https://perals.xyz/jobs/2009-2010-abaden/</guid>
 				<description>&lt;p&gt;I developed various &lt;em&gt;web-based and desktop applications&lt;/em&gt; for a dental clinic team to improve&#xA;their workflows in their daily tasks.&lt;/p&gt;</description>
 			</item>
 	</channel>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Django on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/django/</link>
+		<link>https://perals.xyz/tags/django/</link>
 		<description>Recent content in Django on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,40 +12,40 @@
 		
 			<lastBuildDate>Wed, 18 Nov 2020 22:29:14 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/django/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/django/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Importing blog posts from Django to Hugo</title>
-				<link>https://example.org/posts/68/</link>
+				<link>https://perals.xyz/posts/68/</link>
 				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-				<guid>https://example.org/posts/68/</guid>
+				<guid>https://perals.xyz/posts/68/</guid>
 				<description>&lt;p&gt;Last year I started a sort of basic Dango-based sort of simple blog just to jot down small software-related learnings in Markdown. I hosted it on Heroku, which is free but sleeps after 30 minutes of inactivity. That&amp;rsquo;s OK for me as a user, but I would not want potential visitors to have to wait for the instance to wake up. At the same time, not sure it&amp;rsquo;s worth paying for Django hosting just for such a minor project.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Django&#39;s `pre_save` signal</title>
-				<link>https://example.org/posts/12/</link>
+				<link>https://perals.xyz/posts/12/</link>
 				<pubDate>Sat, 28 Jul 2018 22:45:03 +0000</pubDate>
-				<guid>https://example.org/posts/12/</guid>
+				<guid>https://perals.xyz/posts/12/</guid>
 				<description>&lt;p&gt;I found it useful for adding custom &lt;code&gt;created_date&lt;/code&gt; and &lt;code&gt;modified_date&lt;/code&gt; fields to a model without overriding its &lt;em&gt;save&lt;/em&gt; method.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;d find a method-based syntax nicer, but it&amp;rsquo;s OK.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Django-markdown2 doesn&#39;t support fenced code blocks unless explicitly specified</title>
-				<link>https://example.org/posts/13/</link>
+				<link>https://perals.xyz/posts/13/</link>
 				<pubDate>Sat, 28 Jul 2018 22:44:53 +0000</pubDate>
-				<guid>https://example.org/posts/13/</guid>
+				<guid>https://perals.xyz/posts/13/</guid>
 				<description>&lt;p&gt;The feature has to be added as an extra feature in the template tag:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{ some_text | markdown:&amp;#34;fenced-code-blocks&amp;#34; }}&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2010-2012-cm/</link>
+				<link>https://perals.xyz/jobs/2010-2012-cm/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2010-2012-cm/</guid>
+				<guid>https://perals.xyz/jobs/2010-2012-cm/</guid>
 				<description>&lt;p&gt;Content Mind was a small Barcelona-based startup behind a health information portal (&lt;i&gt;Nos Cuidamos&lt;/i&gt;).&lt;/p&gt;&#xA;&lt;p&gt;I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2012-2019-ixds/</link>
+				<link>https://perals.xyz/jobs/2012-2019-ixds/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2012-2019-ixds/</guid>
+				<guid>https://perals.xyz/jobs/2012-2019-ixds/</guid>
 				<description>&lt;p&gt;In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.&lt;/p&gt;</description>
 			</item>
 	</channel>

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>C&#43;&#43; on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/c&#43;&#43;/</link>
+		<link>https://perals.xyz/tags/c&#43;&#43;/</link>
 		<description>Recent content in C&#43;&#43; on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,12 +10,12 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/c++/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/c++/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Terra Cognita</title>
-				<link>https://example.org/projects/terra-cognita/</link>
+				<link>https://perals.xyz/projects/terra-cognita/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/terra-cognita/</guid>
+				<guid>https://perals.xyz/projects/terra-cognita/</guid>
 				<description>&lt;p&gt;As I moved to Berlin in 2012, I started tracking my movements and then wrote an OpenFrameworks app that let me &lt;em&gt;visualize my process of getting to know a new place&lt;/em&gt;.&lt;/p&gt;</description>
 			</item>
 	</channel>

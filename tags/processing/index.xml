@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Processing on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/processing/</link>
+		<link>https://perals.xyz/tags/processing/</link>
 		<description>Recent content in Processing on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,19 +10,19 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/processing/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/processing/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Big Bother</title>
-				<link>https://example.org/projects/big-bother/</link>
+				<link>https://perals.xyz/projects/big-bother/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/big-bother/</guid>
+				<guid>https://perals.xyz/projects/big-bother/</guid>
 				<description>&lt;p&gt;&lt;em&gt;Big Bother&lt;/em&gt; (sic) is a generative sketch that features an eye on a large screen. This eye has the ability to mutate a little when it detects movement around: a new pupil appears to follow every “target”, with the aim to follow each watcher individually.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Garbuix</title>
-				<link>https://example.org/projects/garbuix/</link>
+				<link>https://perals.xyz/projects/garbuix/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/garbuix/</guid>
+				<guid>https://perals.xyz/projects/garbuix/</guid>
 				<description>&lt;p&gt;Exploring diverse patterns in 2D particle systems, using Processing.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;img/garbuix-01.png&#34; alt=&#34;Garbuix sample output&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Garbuix (/gəɾβúʃ/) is the combination of a Processing sketch with a web-based user interface to explore visually interesting behaviours of 2D systems.&lt;/p&gt;</description>
 			</item>
 	</channel>

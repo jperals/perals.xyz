@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Vue.js on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/vue.js/</link>
+		<link>https://perals.xyz/tags/vue.js/</link>
 		<description>Recent content in Vue.js on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,26 +10,26 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/vue.js/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/vue.js/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2012-2019-ixds/</link>
+				<link>https://perals.xyz/jobs/2012-2019-ixds/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2012-2019-ixds/</guid>
+				<guid>https://perals.xyz/jobs/2012-2019-ixds/</guid>
 				<description>&lt;p&gt;In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Spex</title>
-				<link>https://example.org/projects/spex/</link>
+				<link>https://perals.xyz/projects/spex/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/spex/</guid>
+				<guid>https://perals.xyz/projects/spex/</guid>
 				<description>&lt;p&gt;Spex is a tool to help interdisciplinary teams be aligned on design ideas. As part of a research project at IXDS, we developed a functional MVP of Spex in 12 work days.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>ZeroDivs</title>
-				<link>https://example.org/projects/zerodivs/</link>
+				<link>https://perals.xyz/projects/zerodivs/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/zerodivs/</guid>
+				<guid>https://perals.xyz/projects/zerodivs/</guid>
 				<description>&lt;div&gt;&#xA;    &lt;img alt=&#34;Animation showing an illustration being created with ZeroDivs&#34; class=&#34;enlarge&#34; src=&#34;zerodivs-sample-03-x10.gif&#34; /&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;As a web developer I strive to write code that is semantic and concise. And CSS is an often underrated hero that can help you avoid unnecessary scripts and markup. But —just how far can it go?&lt;/p&gt;</description>
 			</item>
 	</channel>

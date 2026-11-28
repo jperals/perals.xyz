@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/</link>
+		<link>https://perals.xyz/tags/</link>
 		<description>Recent content in Tags on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,299 +12,299 @@
 		
 			<lastBuildDate>Wed, 18 Nov 2020 22:29:14 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Django</title>
-				<link>https://example.org/tags/django/</link>
+				<link>https://perals.xyz/tags/django/</link>
 				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-				<guid>https://example.org/tags/django/</guid>
+				<guid>https://perals.xyz/tags/django/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>JavaScript</title>
-				<link>https://example.org/tags/javascript/</link>
+				<link>https://perals.xyz/tags/javascript/</link>
 				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-				<guid>https://example.org/tags/javascript/</guid>
+				<guid>https://perals.xyz/tags/javascript/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Markdown</title>
-				<link>https://example.org/tags/markdown/</link>
+				<link>https://perals.xyz/tags/markdown/</link>
 				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-				<guid>https://example.org/tags/markdown/</guid>
+				<guid>https://perals.xyz/tags/markdown/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Node.js</title>
-				<link>https://example.org/tags/node.js/</link>
+				<link>https://perals.xyz/tags/node.js/</link>
 				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-				<guid>https://example.org/tags/node.js/</guid>
+				<guid>https://perals.xyz/tags/node.js/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Git</title>
-				<link>https://example.org/tags/git/</link>
+				<link>https://perals.xyz/tags/git/</link>
 				<pubDate>Thu, 29 Aug 2019 07:47:22 +0000</pubDate>
-				<guid>https://example.org/tags/git/</guid>
+				<guid>https://perals.xyz/tags/git/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>CSS</title>
-				<link>https://example.org/tags/css/</link>
+				<link>https://perals.xyz/tags/css/</link>
 				<pubDate>Sat, 10 Aug 2019 20:58:55 +0000</pubDate>
-				<guid>https://example.org/tags/css/</guid>
+				<guid>https://perals.xyz/tags/css/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Unix</title>
-				<link>https://example.org/tags/unix/</link>
+				<link>https://perals.xyz/tags/unix/</link>
 				<pubDate>Fri, 30 Nov 2018 12:05:47 +0000</pubDate>
-				<guid>https://example.org/tags/unix/</guid>
+				<guid>https://perals.xyz/tags/unix/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Coffeescript</title>
-				<link>https://example.org/tags/coffeescript/</link>
+				<link>https://perals.xyz/tags/coffeescript/</link>
 				<pubDate>Wed, 26 Sep 2018 20:59:32 +0000</pubDate>
-				<guid>https://example.org/tags/coffeescript/</guid>
+				<guid>https://perals.xyz/tags/coffeescript/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Devops</title>
-				<link>https://example.org/tags/devops/</link>
+				<link>https://perals.xyz/tags/devops/</link>
 				<pubDate>Wed, 01 Aug 2018 19:47:23 +0000</pubDate>
-				<guid>https://example.org/tags/devops/</guid>
+				<guid>https://perals.xyz/tags/devops/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Android</title>
-				<link>https://example.org/tags/android/</link>
+				<link>https://perals.xyz/tags/android/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/android/</guid>
+				<guid>https://perals.xyz/tags/android/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Angular</title>
-				<link>https://example.org/tags/angular/</link>
+				<link>https://perals.xyz/tags/angular/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/angular/</guid>
+				<guid>https://perals.xyz/tags/angular/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>C&#43;&#43;</title>
-				<link>https://example.org/tags/c&#43;&#43;/</link>
+				<link>https://perals.xyz/tags/c&#43;&#43;/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/c&#43;&#43;/</guid>
+				<guid>https://perals.xyz/tags/c&#43;&#43;/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Firebase</title>
-				<link>https://example.org/tags/firebase/</link>
+				<link>https://perals.xyz/tags/firebase/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/firebase/</guid>
+				<guid>https://perals.xyz/tags/firebase/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Gatsby</title>
-				<link>https://example.org/tags/gatsby/</link>
+				<link>https://perals.xyz/tags/gatsby/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/gatsby/</guid>
+				<guid>https://perals.xyz/tags/gatsby/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>GraphQL</title>
-				<link>https://example.org/tags/graphql/</link>
+				<link>https://perals.xyz/tags/graphql/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/graphql/</guid>
+				<guid>https://perals.xyz/tags/graphql/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Gulp</title>
-				<link>https://example.org/tags/gulp/</link>
+				<link>https://perals.xyz/tags/gulp/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/gulp/</guid>
+				<guid>https://perals.xyz/tags/gulp/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>HTML</title>
-				<link>https://example.org/tags/html/</link>
+				<link>https://perals.xyz/tags/html/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/html/</guid>
+				<guid>https://perals.xyz/tags/html/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>IoT</title>
-				<link>https://example.org/tags/iot/</link>
+				<link>https://perals.xyz/tags/iot/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/iot/</guid>
+				<guid>https://perals.xyz/tags/iot/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Java</title>
-				<link>https://example.org/tags/java/</link>
+				<link>https://perals.xyz/tags/java/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/java/</guid>
+				<guid>https://perals.xyz/tags/java/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>JQuery</title>
-				<link>https://example.org/tags/jquery/</link>
+				<link>https://perals.xyz/tags/jquery/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/jquery/</guid>
+				<guid>https://perals.xyz/tags/jquery/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>LAMP</title>
-				<link>https://example.org/tags/lamp/</link>
+				<link>https://perals.xyz/tags/lamp/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/lamp/</guid>
+				<guid>https://perals.xyz/tags/lamp/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Maps</title>
-				<link>https://example.org/tags/maps/</link>
+				<link>https://perals.xyz/tags/maps/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/maps/</guid>
+				<guid>https://perals.xyz/tags/maps/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>MongoDB</title>
-				<link>https://example.org/tags/mongodb/</link>
+				<link>https://perals.xyz/tags/mongodb/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/mongodb/</guid>
+				<guid>https://perals.xyz/tags/mongodb/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>MQTT</title>
-				<link>https://example.org/tags/mqtt/</link>
+				<link>https://perals.xyz/tags/mqtt/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/mqtt/</guid>
+				<guid>https://perals.xyz/tags/mqtt/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Npm</title>
-				<link>https://example.org/tags/npm/</link>
+				<link>https://perals.xyz/tags/npm/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/npm/</guid>
+				<guid>https://perals.xyz/tags/npm/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>OpenFrameworks</title>
-				<link>https://example.org/tags/openframeworks/</link>
+				<link>https://perals.xyz/tags/openframeworks/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/openframeworks/</guid>
+				<guid>https://perals.xyz/tags/openframeworks/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>OpenOffice.org Basic</title>
-				<link>https://example.org/tags/openoffice.org-basic/</link>
+				<link>https://perals.xyz/tags/openoffice.org-basic/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/openoffice.org-basic/</guid>
+				<guid>https://perals.xyz/tags/openoffice.org-basic/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>PHP</title>
-				<link>https://example.org/tags/php/</link>
+				<link>https://perals.xyz/tags/php/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/php/</guid>
+				<guid>https://perals.xyz/tags/php/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Plone</title>
-				<link>https://example.org/tags/plone/</link>
+				<link>https://perals.xyz/tags/plone/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/plone/</guid>
+				<guid>https://perals.xyz/tags/plone/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Processing</title>
-				<link>https://example.org/tags/processing/</link>
+				<link>https://perals.xyz/tags/processing/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/processing/</guid>
+				<guid>https://perals.xyz/tags/processing/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Python</title>
-				<link>https://example.org/tags/python/</link>
+				<link>https://perals.xyz/tags/python/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/python/</guid>
+				<guid>https://perals.xyz/tags/python/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>React.js</title>
-				<link>https://example.org/tags/react.js/</link>
+				<link>https://perals.xyz/tags/react.js/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/react.js/</guid>
+				<guid>https://perals.xyz/tags/react.js/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Redux</title>
-				<link>https://example.org/tags/redux/</link>
+				<link>https://perals.xyz/tags/redux/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/redux/</guid>
+				<guid>https://perals.xyz/tags/redux/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>SCSS</title>
-				<link>https://example.org/tags/scss/</link>
+				<link>https://perals.xyz/tags/scss/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/scss/</guid>
+				<guid>https://perals.xyz/tags/scss/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>SVN</title>
-				<link>https://example.org/tags/svn/</link>
+				<link>https://perals.xyz/tags/svn/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/svn/</guid>
+				<guid>https://perals.xyz/tags/svn/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Twitter</title>
-				<link>https://example.org/tags/twitter/</link>
+				<link>https://perals.xyz/tags/twitter/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/twitter/</guid>
+				<guid>https://perals.xyz/tags/twitter/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Typescript</title>
-				<link>https://example.org/tags/typescript/</link>
+				<link>https://perals.xyz/tags/typescript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/typescript/</guid>
+				<guid>https://perals.xyz/tags/typescript/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Visualization</title>
-				<link>https://example.org/tags/visualization/</link>
+				<link>https://perals.xyz/tags/visualization/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/visualization/</guid>
+				<guid>https://perals.xyz/tags/visualization/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Vue.js</title>
-				<link>https://example.org/tags/vue.js/</link>
+				<link>https://perals.xyz/tags/vue.js/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/vue.js/</guid>
+				<guid>https://perals.xyz/tags/vue.js/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Vuex</title>
-				<link>https://example.org/tags/vuex/</link>
+				<link>https://perals.xyz/tags/vuex/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/vuex/</guid>
+				<guid>https://perals.xyz/tags/vuex/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>WordPress</title>
-				<link>https://example.org/tags/wordpress/</link>
+				<link>https://perals.xyz/tags/wordpress/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/wordpress/</guid>
+				<guid>https://perals.xyz/tags/wordpress/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Zoho Creator</title>
-				<link>https://example.org/tags/zoho-creator/</link>
+				<link>https://perals.xyz/tags/zoho-creator/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/tags/zoho-creator/</guid>
+				<guid>https://perals.xyz/tags/zoho-creator/</guid>
 				<description></description>
 			</item>
 	</channel>

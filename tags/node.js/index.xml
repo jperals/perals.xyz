@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Node.js on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/node.js/</link>
+		<link>https://perals.xyz/tags/node.js/</link>
 		<description>Recent content in Node.js on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,33 +12,33 @@
 		
 			<lastBuildDate>Wed, 18 Nov 2020 22:29:14 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/node.js/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/node.js/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Importing blog posts from Django to Hugo</title>
-				<link>https://example.org/posts/68/</link>
+				<link>https://perals.xyz/posts/68/</link>
 				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-				<guid>https://example.org/posts/68/</guid>
+				<guid>https://perals.xyz/posts/68/</guid>
 				<description>&lt;p&gt;Last year I started a sort of basic Dango-based sort of simple blog just to jot down small software-related learnings in Markdown. I hosted it on Heroku, which is free but sleeps after 30 minutes of inactivity. That&amp;rsquo;s OK for me as a user, but I would not want potential visitors to have to wait for the instance to wake up. At the same time, not sure it&amp;rsquo;s worth paying for Django hosting just for such a minor project.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>`__dirname` in Node.js returns the directory of the current file</title>
-				<link>https://example.org/posts/20/</link>
+				<link>https://perals.xyz/posts/20/</link>
 				<pubDate>Sun, 09 Sep 2018 08:11:00 +0000</pubDate>
-				<guid>https://example.org/posts/20/</guid>
+				<guid>https://perals.xyz/posts/20/</guid>
 				<description>&lt;p&gt;Official documentation: &lt;a href=&#34;https://nodejs.org/docs/latest/api/modules.html#modules_dirname&#34;&gt;https://nodejs.org/docs/latest/api/modules.html#modules_dirname&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Notes:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;This is a different thing than &lt;code&gt;process.cwd()&lt;/code&gt;, as the current file directory and the current working directory may not be necessarily the same.&lt;/li&gt;&#xA;&lt;li&gt;This works when executing Node.js files but not on the Node.js console. I guess that&amp;rsquo;s because in the latter case the code is not being executed from within a file.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2012-2019-ixds/</link>
+				<link>https://perals.xyz/jobs/2012-2019-ixds/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2012-2019-ixds/</guid>
+				<guid>https://perals.xyz/jobs/2012-2019-ixds/</guid>
 				<description>&lt;p&gt;In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Colors of Twitter</title>
-				<link>https://example.org/projects/colors-of-twitter/</link>
+				<link>https://perals.xyz/projects/colors-of-twitter/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/colors-of-twitter/</guid>
+				<guid>https://perals.xyz/projects/colors-of-twitter/</guid>
 				<description>&lt;p&gt;Basically by combining Twitter feed data (100 million tweets and counting) with a language detector (together with some geometric post-processing, and lots of hours of coding), I was able to offer a quite detailed look at the language geography of the Twitter universe.&lt;/p&gt;</description>
 			</item>
 	</channel>

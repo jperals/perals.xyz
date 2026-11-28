@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>React.js on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/react.js/</link>
+		<link>https://perals.xyz/tags/react.js/</link>
 		<description>Recent content in React.js on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,19 +10,19 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/react.js/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/react.js/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2019-nbt/</link>
+				<link>https://perals.xyz/jobs/2019-nbt/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2019-nbt/</guid>
+				<guid>https://perals.xyz/jobs/2019-nbt/</guid>
 				<description>&lt;p&gt;As a startup incubator, Next Big Thing brought me the chance to get involved in a variety of innovative projects across the whole development cycle —from prototyping to production.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2020-amazon/</link>
+				<link>https://perals.xyz/jobs/2020-amazon/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2020-amazon/</guid>
+				<guid>https://perals.xyz/jobs/2020-amazon/</guid>
 				<description>&lt;p&gt;In 2020 I joined Amazon, where I contributed to the launch of the &lt;a href=&#34;https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-quick-setup.html&#34;&gt;AWS Systems Manager Quick Setup&lt;/a&gt; console.&lt;/p&gt;&#xA;&lt;p&gt;Since 2022 I am part of the team behind &lt;a href=&#34;https://cloudscape.design&#34;&gt;Cloudscape&lt;/a&gt;, the AWS design system.&lt;/p&gt;</description>
 			</item>
 	</channel>

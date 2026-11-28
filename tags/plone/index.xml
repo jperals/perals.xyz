@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Plone on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/plone/</link>
+		<link>https://perals.xyz/tags/plone/</link>
 		<description>Recent content in Plone on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,12 +10,12 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/plone/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/plone/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2010-2012-cm/</link>
+				<link>https://perals.xyz/jobs/2010-2012-cm/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2010-2012-cm/</guid>
+				<guid>https://perals.xyz/jobs/2010-2012-cm/</guid>
 				<description>&lt;p&gt;Content Mind was a small Barcelona-based startup behind a health information portal (&lt;i&gt;Nos Cuidamos&lt;/i&gt;).&lt;/p&gt;&#xA;&lt;p&gt;I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.&lt;/p&gt;</description>
 			</item>
 	</channel>

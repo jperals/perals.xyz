@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Unix on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/unix/</link>
+		<link>https://perals.xyz/tags/unix/</link>
 		<description>Recent content in Unix on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Fri, 30 Nov 2018 12:05:47 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.org/tags/unix/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/unix/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Use the `time` Unix command before another command to know how long it took</title>
-				<link>https://example.org/posts/61/</link>
+				<link>https://perals.xyz/posts/61/</link>
 				<pubDate>Fri, 30 Nov 2018 12:05:47 +0000</pubDate>
-				<guid>https://example.org/posts/61/</guid>
+				<guid>https://perals.xyz/posts/61/</guid>
 				<description>&lt;p&gt;For example, instead of just:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;node .&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;You can do:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;time node .&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;to get some basic extra execution time numbers without the need of extra performance calculations from your app&amp;rsquo;s side.&lt;/p&gt;</description>
 			</item>
 	</channel>

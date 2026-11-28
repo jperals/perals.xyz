@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Jobs on Joan Perals — UX Developer</title>
-		<link>https://example.org/jobs/</link>
+		<link>https://perals.xyz/jobs/</link>
 		<description>Recent content in Jobs on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,54 +10,54 @@
 		
 		
 		
-			<atom:link href="https://example.org/jobs/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/jobs/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2008-2009-freelancing/</link>
+				<link>https://perals.xyz/jobs/2008-2009-freelancing/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2008-2009-freelancing/</guid>
+				<guid>https://perals.xyz/jobs/2008-2009-freelancing/</guid>
 				<description>&lt;p&gt;My first paid work as a developer was a &lt;em&gt;WordPress&lt;/em&gt;-based website for a startup. I took care&#xA;of both design and development and wrote a custom theme from scratch.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2009-2010-abaden/</link>
+				<link>https://perals.xyz/jobs/2009-2010-abaden/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2009-2010-abaden/</guid>
+				<guid>https://perals.xyz/jobs/2009-2010-abaden/</guid>
 				<description>&lt;p&gt;I developed various &lt;em&gt;web-based and desktop applications&lt;/em&gt; for a dental clinic team to improve&#xA;their workflows in their daily tasks.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2010-2010-linka/</link>
+				<link>https://perals.xyz/jobs/2010-2010-linka/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2010-2010-linka/</guid>
+				<guid>https://perals.xyz/jobs/2010-2010-linka/</guid>
 				<description>&lt;p&gt;&#xA;I took care of the &lt;em&gt;implementation of HTML page layouts&lt;/em&gt; based on Photosop references, for various customers.&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2010-2012-cm/</link>
+				<link>https://perals.xyz/jobs/2010-2012-cm/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2010-2012-cm/</guid>
+				<guid>https://perals.xyz/jobs/2010-2012-cm/</guid>
 				<description>&lt;p&gt;Content Mind was a small Barcelona-based startup behind a health information portal (&lt;i&gt;Nos Cuidamos&lt;/i&gt;).&lt;/p&gt;&#xA;&lt;p&gt;I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2012-2019-ixds/</link>
+				<link>https://perals.xyz/jobs/2012-2019-ixds/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2012-2019-ixds/</guid>
+				<guid>https://perals.xyz/jobs/2012-2019-ixds/</guid>
 				<description>&lt;p&gt;In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2019-nbt/</link>
+				<link>https://perals.xyz/jobs/2019-nbt/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2019-nbt/</guid>
+				<guid>https://perals.xyz/jobs/2019-nbt/</guid>
 				<description>&lt;p&gt;As a startup incubator, Next Big Thing brought me the chance to get involved in a variety of innovative projects across the whole development cycle —from prototyping to production.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2020-amazon/</link>
+				<link>https://perals.xyz/jobs/2020-amazon/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2020-amazon/</guid>
+				<guid>https://perals.xyz/jobs/2020-amazon/</guid>
 				<description>&lt;p&gt;In 2020 I joined Amazon, where I contributed to the launch of the &lt;a href=&#34;https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-quick-setup.html&#34;&gt;AWS Systems Manager Quick Setup&lt;/a&gt; console.&lt;/p&gt;&#xA;&lt;p&gt;Since 2022 I am part of the team behind &lt;a href=&#34;https://cloudscape.design&#34;&gt;Cloudscape&lt;/a&gt;, the AWS design system.&lt;/p&gt;</description>
 			</item>
 	</channel>

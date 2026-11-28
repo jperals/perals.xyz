@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>MQTT on Joan Perals — UX Developer</title>
-		<link>https://example.org/tags/mqtt/</link>
+		<link>https://perals.xyz/tags/mqtt/</link>
 		<description>Recent content in MQTT on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -10,12 +10,12 @@
 		
 		
 		
-			<atom:link href="https://example.org/tags/mqtt/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/tags/mqtt/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2012-2019-ixds/</link>
+				<link>https://perals.xyz/jobs/2012-2019-ixds/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2012-2019-ixds/</guid>
+				<guid>https://perals.xyz/jobs/2012-2019-ixds/</guid>
 				<description>&lt;p&gt;In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.&lt;/p&gt;</description>
 			</item>
 	</channel>

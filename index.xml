@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Joan Perals — UX Engineer on Joan Perals — UX Developer</title>
-		<link>https://example.org/</link>
+		<link>https://perals.xyz/</link>
 		<description>Recent content in Joan Perals — UX Engineer on Joan Perals — UX Developer</description>
 		<generator>Hugo</generator>
 		<language>en-us</language>
@@ -12,411 +12,411 @@
 		
 			<lastBuildDate>Mon, 11 Oct 2021 21:02:03 +0000</lastBuildDate>
 		
-			<atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://perals.xyz/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>I switched to iPhone and I&#39;m disappointed</title>
-				<link>https://example.org/posts/i-switched-to-iphone-and-i-m-disappointed-5bld/</link>
+				<link>https://perals.xyz/posts/i-switched-to-iphone-and-i-m-disappointed-5bld/</link>
 				<pubDate>Mon, 11 Oct 2021 21:02:03 +0000</pubDate>
-				<guid>https://example.org/posts/i-switched-to-iphone-and-i-m-disappointed-5bld/</guid>
+				<guid>https://perals.xyz/posts/i-switched-to-iphone-and-i-m-disappointed-5bld/</guid>
 				<description>&lt;p&gt;After about 8 years using Android phones and having become somewhat disappointed by how much a pervasive system it can be even if being somewhat open-source-based, and also having been close to the UI/UX design world for some time, I decided to give a try to the iPhone and experience the superior UI/UX design which, in my mind, it was supposed to have.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Importing blog posts from Django to Hugo</title>
-				<link>https://example.org/posts/68/</link>
+				<link>https://perals.xyz/posts/68/</link>
 				<pubDate>Wed, 18 Nov 2020 22:29:14 +0000</pubDate>
-				<guid>https://example.org/posts/68/</guid>
+				<guid>https://perals.xyz/posts/68/</guid>
 				<description>&lt;p&gt;Last year I started a sort of basic Dango-based sort of simple blog just to jot down small software-related learnings in Markdown. I hosted it on Heroku, which is free but sleeps after 30 minutes of inactivity. That&amp;rsquo;s OK for me as a user, but I would not want potential visitors to have to wait for the instance to wake up. At the same time, not sure it&amp;rsquo;s worth paying for Django hosting just for such a minor project.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Functions can be overriden by declaring them more than once in JavaScript</title>
-				<link>https://example.org/posts/75/</link>
+				<link>https://perals.xyz/posts/75/</link>
 				<pubDate>Sat, 18 Jan 2020 14:19:47 +0000</pubDate>
-				<guid>https://example.org/posts/75/</guid>
+				<guid>https://perals.xyz/posts/75/</guid>
 				<description>&lt;p&gt;Example:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;f&lt;/span&gt;() {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;function&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;f&lt;/span&gt;() {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;f&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;// Result: 2&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Declaring functions by declaring &lt;code&gt;const&lt;/code&gt; instead prevents this by raising an error:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>JavaScript&#39;s `Array.prototype.sort` sorts numbers as if they were strings</title>
-				<link>https://example.org/posts/74/</link>
+				<link>https://perals.xyz/posts/74/</link>
 				<pubDate>Sat, 30 Nov 2019 17:36:58 +0000</pubDate>
-				<guid>https://example.org/posts/74/</guid>
+				<guid>https://perals.xyz/posts/74/</guid>
 				<description>&lt;p&gt;This:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;[&lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;].&lt;span style=&#34;color:#a6e22e&#34;&gt;sort&lt;/span&gt;()&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;outputs this:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;[&lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;, &lt;span style=&#34;color:#ae81ff&#34;&gt;3&lt;/span&gt;]&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;because apparently, elements are converted to strings before comparing them.&lt;/p&gt;&#xA;&lt;p&gt;To compare numbers correctly, we can use a compare function:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>`getElementsByTagName` is much faster than `querySelectorAll`</title>
-				<link>https://example.org/posts/70/</link>
+				<link>https://perals.xyz/posts/70/</link>
 				<pubDate>Sun, 24 Nov 2019 17:19:49 +0000</pubDate>
-				<guid>https://example.org/posts/70/</guid>
+				<guid>https://perals.xyz/posts/70/</guid>
 				<description>&lt;p&gt;According to the section &lt;em&gt;What is a Pattern?&lt;/em&gt; of the book &lt;em&gt;Learning JavaScript Design Patterns&lt;/em&gt; by Addi Osmani: &lt;a href=&#34;https://addyosmani.com/resources/essentialjsdesignpatterns/book/#whatisapattern&#34;&gt;https://addyosmani.com/resources/essentialjsdesignpatterns/book/#whatisapattern&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;So, &lt;em&gt;if&lt;/em&gt; selecting by class, this&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Return a resolved promise with `Promise.resolve`</title>
-				<link>https://example.org/posts/73/</link>
+				<link>https://perals.xyz/posts/73/</link>
 				<pubDate>Sun, 24 Nov 2019 17:15:27 +0000</pubDate>
-				<guid>https://example.org/posts/73/</guid>
+				<guid>https://perals.xyz/posts/73/</guid>
 				<description>&lt;p&gt;When I wanted to return a promise which is already resolved, I used to do this:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;new&lt;/span&gt; Promise(&lt;span style=&#34;color:#a6e22e&#34;&gt;resolve&lt;/span&gt; =&amp;gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;resolve&lt;/span&gt;(&lt;span style=&#34;color:#a6e22e&#34;&gt;value&lt;/span&gt;))&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;But it can be done in a simpler way like this:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>File naming: kebab-case or camelCase?</title>
-				<link>https://example.org/posts/file-naming-kebab-case-or-camelcase-gga/</link>
+				<link>https://perals.xyz/posts/file-naming-kebab-case-or-camelcase-gga/</link>
 				<pubDate>Wed, 23 Oct 2019 22:20:11 +0000</pubDate>
-				<guid>https://example.org/posts/file-naming-kebab-case-or-camelcase-gga/</guid>
+				<guid>https://perals.xyz/posts/file-naming-kebab-case-or-camelcase-gga/</guid>
 				<description>&lt;p&gt;When it comes to name files and directories, kebab-case should have the following advantages over camelCase:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Easier to type: no need to hold one key while typing another&lt;/li&gt;&#xA;&lt;li&gt;More readable: words are more clearly separated&lt;/li&gt;&#xA;&lt;li&gt;No problems for non case-sensitive file systems or configurations&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;However, camelCase seems to have become the standard for naming files in frontend. Why is that? Maybe because of &amp;ldquo;convention contamination&amp;rdquo; from JavaScript? Does anyone have other, maybe more solid, reasons for that?&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Why are you using React?</title>
-				<link>https://example.org/posts/why-are-you-using-react-42g8/</link>
+				<link>https://perals.xyz/posts/why-are-you-using-react-42g8/</link>
 				<pubDate>Wed, 16 Oct 2019 21:19:09 +0000</pubDate>
-				<guid>https://example.org/posts/why-are-you-using-react-42g8/</guid>
+				<guid>https://perals.xyz/posts/why-are-you-using-react-42g8/</guid>
 				<description>&lt;p&gt;React is the most used library for frontend development these days, and I would like to better understand why that is. So if you use, have used or are planning to use React, I am curious to read from you what were/are the reasons to adopt it, for example:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>CSS-only low-poly Earth Globe</title>
-				<link>https://example.org/posts/css-only-low-poly-earth-globe-1idc/</link>
+				<link>https://perals.xyz/posts/css-only-low-poly-earth-globe-1idc/</link>
 				<pubDate>Sat, 12 Oct 2019 21:42:15 +0000</pubDate>
-				<guid>https://example.org/posts/css-only-low-poly-earth-globe-1idc/</guid>
+				<guid>https://perals.xyz/posts/css-only-low-poly-earth-globe-1idc/</guid>
 				<description>&lt;p&gt;CSS-only Earth Globe experiment on CodePen: &lt;a href=&#34;https://codepen.io/jperals/full/ExYqwyJ&#34;&gt;https://codepen.io/jperals/full/ExYqwyJ&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;(Visit with caution: it&amp;rsquo;s a bit resource hungry)&lt;/p&gt;&#xA;&lt;p&gt;Features:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;CSS 3D transforms&lt;/li&gt;&#xA;&lt;li&gt;CSS animations&lt;/li&gt;&#xA;&lt;li&gt;CSS gradient backgrounds&lt;/li&gt;&#xA;&lt;li&gt;CSS pseudo-selectors (&lt;code&gt;:before&lt;/code&gt;, &lt;code&gt;:after&lt;/code&gt;, &lt;code&gt;:nth-child&lt;/code&gt;)&lt;/li&gt;&#xA;&lt;li&gt;SCSS with trigonometric functions&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;The hardest part was to stretch the tiles according to the spherical surface (note that they are trapeziums, not rectangles, otherwise they would cross and overlap each other). For this an extra &lt;code&gt;:before&lt;/code&gt; pseudo-element was required which gets a slight 3D rotation. I wrote an isolated CodePen with the formula that finds the exact 3D transformation to render a specific trapezoid, which can be found &lt;a href=&#34;https://codepen.io/jperals/pen/WNeBqBG&#34;&gt;here&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Push current Git branch with `git push -u origin HEAD`</title>
-				<link>https://example.org/posts/69/</link>
+				<link>https://perals.xyz/posts/69/</link>
 				<pubDate>Thu, 29 Aug 2019 07:47:22 +0000</pubDate>
-				<guid>https://example.org/posts/69/</guid>
+				<guid>https://perals.xyz/posts/69/</guid>
 				<description>&lt;p&gt;If you try to do just &lt;code&gt;git push&lt;/code&gt; a Git branch that is new and not in the remote yet, you get this message, which suggests that you need some extra arguments:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Stage specific lines with `git add -p`</title>
-				<link>https://example.org/posts/67/</link>
+				<link>https://perals.xyz/posts/67/</link>
 				<pubDate>Sun, 18 Aug 2019 21:36:15 +0000</pubDate>
-				<guid>https://example.org/posts/67/</guid>
+				<guid>https://perals.xyz/posts/67/</guid>
 				<description>&lt;p&gt;For example:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;git add -p my-file.js&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;will start an interactive prompt that will show every hunk (block of changed lines) in the file and ask if you want to stage it or not (among other options).&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Organize CSS rulesets by their declarations&#39; purpose</title>
-				<link>https://example.org/posts/66/</link>
+				<link>https://perals.xyz/posts/66/</link>
 				<pubDate>Sat, 10 Aug 2019 20:58:55 +0000</pubDate>
-				<guid>https://example.org/posts/66/</guid>
+				<guid>https://perals.xyz/posts/66/</guid>
 				<description>&lt;p&gt;In CSS one is tempted to group all possible declarations of one selector together, so as to not repeat the selector. So if we find this:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>`Math.max` and `Math.min` accept more than two arguments</title>
-				<link>https://example.org/posts/65/</link>
+				<link>https://perals.xyz/posts/65/</link>
 				<pubDate>Wed, 24 Jul 2019 19:49:21 +0000</pubDate>
-				<guid>https://example.org/posts/65/</guid>
+				<guid>https://perals.xyz/posts/65/</guid>
 				<description>&lt;p&gt;For example:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;Math.max(1, 3, 2);&#xD;&#xA;// Output: 3&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Also this will work:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;const array = [1,3,2];&#xD;&#xA;Math.max(...array);&#xD;&#xA;// Output: 3&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;See the Mozilla docs:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>The W3C has a wiki</title>
-				<link>https://example.org/posts/64/</link>
+				<link>https://perals.xyz/posts/64/</link>
 				<pubDate>Thu, 09 May 2019 07:17:03 +0000</pubDate>
-				<guid>https://example.org/posts/64/</guid>
+				<guid>https://perals.xyz/posts/64/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;https://www.w3.org/wiki&#34;&gt;https://www.w3.org/wiki&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>In JavaScript, a plus symbol (`&#43;`) in front of a variable casts it to a number</title>
-				<link>https://example.org/posts/63/</link>
+				<link>https://perals.xyz/posts/63/</link>
 				<pubDate>Wed, 08 May 2019 09:24:46 +0000</pubDate>
-				<guid>https://example.org/posts/63/</guid>
+				<guid>https://perals.xyz/posts/63/</guid>
 				<description>&lt;p&gt;For example, &lt;code&gt;+&amp;quot;1&amp;quot;&lt;/code&gt; returns &lt;code&gt;1&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;If the value can&amp;rsquo;t be converted to number type, it will return &lt;code&gt;NaN&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;For example , &lt;code&gt;+&amp;quot;a&amp;quot;&lt;/code&gt; or &lt;code&gt;+{}&lt;/code&gt; return &lt;code&gt;NaN&lt;/code&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>You can add CSS to console logs</title>
-				<link>https://example.org/posts/62/</link>
+				<link>https://perals.xyz/posts/62/</link>
 				<pubDate>Fri, 07 Dec 2018 09:47:54 +0000</pubDate>
-				<guid>https://example.org/posts/62/</guid>
+				<guid>https://perals.xyz/posts/62/</guid>
 				<description>&lt;p&gt;By adding &lt;code&gt;c%&lt;/code&gt; at the beginning of the string, and a second string argument with CSS rules.&lt;/p&gt;&#xA;&lt;p&gt;Example:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;console.log(&amp;#39;%cmessage&amp;#39;, &amp;#39;color: green;line-height:40px&amp;#39;)&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;&lt;a href=&#34;https://coderwall.com/p/fskzdw/colorful-console-log&#34;&gt;https://coderwall.com/p/fskzdw/colorful-console-log&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Use the `time` Unix command before another command to know how long it took</title>
-				<link>https://example.org/posts/61/</link>
+				<link>https://perals.xyz/posts/61/</link>
 				<pubDate>Fri, 30 Nov 2018 12:05:47 +0000</pubDate>
-				<guid>https://example.org/posts/61/</guid>
+				<guid>https://perals.xyz/posts/61/</guid>
 				<description>&lt;p&gt;For example, instead of just:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;node .&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;You can do:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;time node .&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;to get some basic extra execution time numbers without the need of extra performance calculations from your app&amp;rsquo;s side.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>You can set CSS variables with JavaScript</title>
-				<link>https://example.org/posts/60/</link>
+				<link>https://perals.xyz/posts/60/</link>
 				<pubDate>Thu, 15 Nov 2018 17:46:54 +0000</pubDate>
-				<guid>https://example.org/posts/60/</guid>
+				<guid>https://perals.xyz/posts/60/</guid>
 				<description>&lt;p&gt;JavaScript:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-js&#34; data-lang=&#34;js&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;DOMElement&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;style&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;setProperty&lt;/span&gt;(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;--primary-color&amp;#39;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;yellow&amp;#39;&lt;/span&gt;)&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;CSS:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;my-element&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;background-color&lt;/span&gt;: &lt;span style=&#34;color:#a6e22e&#34;&gt;var&lt;/span&gt;(&lt;span style=&#34;color:#f92672&#34;&gt;--&lt;/span&gt;primary&lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;color&lt;/span&gt;);&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;An article with more information:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://medium.com/@_bengarrison/accessing-and-modifying-css-variables-with-javascript-2ccb735bbff0&#34;&gt;https://medium.com/@_bengarrison/accessing-and-modifying-css-variables-with-javascript-2ccb735bbff0&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>CSS `color` attribute doesn&#39;t only affect text</title>
-				<link>https://example.org/posts/59/</link>
+				<link>https://perals.xyz/posts/59/</link>
 				<pubDate>Thu, 25 Oct 2018 07:57:12 +0000</pubDate>
-				<guid>https://example.org/posts/59/</guid>
+				<guid>https://perals.xyz/posts/59/</guid>
 				<description>&lt;p&gt;Its value will also become the color for border and box-shadow, for example, unless those are explicitly set to some other value.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Hanging punctuation in CSS</title>
-				<link>https://example.org/posts/57/</link>
+				<link>https://perals.xyz/posts/57/</link>
 				<pubDate>Wed, 24 Oct 2018 21:05:11 +0000</pubDate>
-				<guid>https://example.org/posts/57/</guid>
+				<guid>https://perals.xyz/posts/57/</guid>
 				<description>&lt;p&gt;To make an initial punctuation mark appear hanging (not within the main text block).&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;p {&#xD;&#xA;  hanging-punctuation: first;&#xD;&#xA;}&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;From this nice article: &lt;a href=&#34;https://betterwebtype.com/rhythm-in-web-typography&#34;&gt;https://betterwebtype.com/rhythm-in-web-typography&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>`toLocaleString` formats numbers according to a given locale</title>
-				<link>https://example.org/posts/24/</link>
+				<link>https://perals.xyz/posts/24/</link>
 				<pubDate>Mon, 15 Oct 2018 11:36:00 +0000</pubDate>
-				<guid>https://example.org/posts/24/</guid>
+				<guid>https://perals.xyz/posts/24/</guid>
 				<description>&lt;p&gt;For example, this:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;(3500).toLocaleString()&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;will return &lt;code&gt;3,500&lt;/code&gt; if using the US English locale.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString&#34;&gt;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>CSS Multi-column Layout allows to dynamically break text into columns</title>
-				<link>https://example.org/posts/23/</link>
+				<link>https://perals.xyz/posts/23/</link>
 				<pubDate>Sun, 14 Oct 2018 14:12:18 +0000</pubDate>
-				<guid>https://example.org/posts/23/</guid>
+				<guid>https://perals.xyz/posts/23/</guid>
 				<description>&lt;p&gt;Simple example:&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-css&#34; data-lang=&#34;css&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;two-columns&lt;/span&gt; {&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;column-count&lt;/span&gt;: &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;MDN docs about the CSS Multi-column layout: &lt;a href=&#34;https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Columns&#34;&gt;https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Columns&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;MDN docs about the CSS &lt;code&gt;multi-column&lt;/code&gt; property in particular: &lt;a href=&#34;https://developer.mozilla.org/en-US/docs/Web/CSS/column-count&#34;&gt;https://developer.mozilla.org/en-US/docs/Web/CSS/column-count&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Coffeescript allows `yes` and `no` or `on` and `off` as aliases for `true` and `false`</title>
-				<link>https://example.org/posts/22/</link>
+				<link>https://perals.xyz/posts/22/</link>
 				<pubDate>Wed, 26 Sep 2018 20:59:32 +0000</pubDate>
-				<guid>https://example.org/posts/22/</guid>
+				<guid>https://perals.xyz/posts/22/</guid>
 				<description>&lt;p&gt;Documentation: &lt;a href=&#34;https://coffeescript.org/#operators&#34;&gt;https://coffeescript.org/#operators&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Discussion (where removing these aliases was proposed and rejected): &lt;a href=&#34;https://github.com/jashkenas/coffeescript/issues/813&#34;&gt;https://github.com/jashkenas/coffeescript/issues/813&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>It is possible to use colors wen logging to the browser developer console</title>
-				<link>https://example.org/posts/21/</link>
+				<link>https://perals.xyz/posts/21/</link>
 				<pubDate>Wed, 26 Sep 2018 09:41:24 +0000</pubDate>
-				<guid>https://example.org/posts/21/</guid>
+				<guid>https://perals.xyz/posts/21/</guid>
 				<description>&lt;p&gt;(At least on Chrome)&lt;/p&gt;&#xA;&lt;p&gt;As seen for example on LottieLayer: &lt;a href=&#34;https://github.com/72/lottie-framer/blob/master/LottieLayer.coffee#L12&#34;&gt;https://github.com/72/lottie-framer/blob/master/LottieLayer.coffee#L12&lt;/a&gt;&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-coffeescript&#34; data-lang=&#34;coffeescript&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;console&lt;/span&gt;.&lt;span style=&#34;color:#a6e22e&#34;&gt;log&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;%c&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;#{&lt;/span&gt;&lt;span style=&#34;color:#a6e22e&#34;&gt;name&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;}&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt; Successfully Included Locally&amp;#34;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;background: #DDFFE3; color: #007814&amp;#34;&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
 			</item>
 			<item>
 				<title>`__dirname` in Node.js returns the directory of the current file</title>
-				<link>https://example.org/posts/20/</link>
+				<link>https://perals.xyz/posts/20/</link>
 				<pubDate>Sun, 09 Sep 2018 08:11:00 +0000</pubDate>
-				<guid>https://example.org/posts/20/</guid>
+				<guid>https://perals.xyz/posts/20/</guid>
 				<description>&lt;p&gt;Official documentation: &lt;a href=&#34;https://nodejs.org/docs/latest/api/modules.html#modules_dirname&#34;&gt;https://nodejs.org/docs/latest/api/modules.html#modules_dirname&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Notes:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;This is a different thing than &lt;code&gt;process.cwd()&lt;/code&gt;, as the current file directory and the current working directory may not be necessarily the same.&lt;/li&gt;&#xA;&lt;li&gt;This works when executing Node.js files but not on the Node.js console. I guess that&amp;rsquo;s because in the latter case the code is not being executed from within a file.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
 			</item>
 			<item>
 				<title>It is possible to use centimeters (`cm`) as unit in CSS</title>
-				<link>https://example.org/posts/19/</link>
+				<link>https://perals.xyz/posts/19/</link>
 				<pubDate>Thu, 30 Aug 2018 07:13:15 +0000</pubDate>
-				<guid>https://example.org/posts/19/</guid>
+				<guid>https://perals.xyz/posts/19/</guid>
 				<description>&lt;p&gt;This can be useful when styling for print.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Favicons can be PNG files</title>
-				<link>https://example.org/posts/18/</link>
+				<link>https://perals.xyz/posts/18/</link>
 				<pubDate>Sat, 25 Aug 2018 22:46:38 +0000</pubDate>
-				<guid>https://example.org/posts/18/</guid>
+				<guid>https://perals.xyz/posts/18/</guid>
 				<description>&lt;p&gt;Apparently all major browsers support using regular PNG files as favicon, so it is possible to happily ditch the &lt;code&gt;.ico&lt;/code&gt; file extension and format in favor of &amp;ldquo;pretty normal&amp;rdquo; PNG files.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Inline elements are not affected by CSS transforms</title>
-				<link>https://example.org/posts/17/</link>
+				<link>https://perals.xyz/posts/17/</link>
 				<pubDate>Thu, 09 Aug 2018 21:00:48 +0000</pubDate>
-				<guid>https://example.org/posts/17/</guid>
+				<guid>https://perals.xyz/posts/17/</guid>
 				<description>&lt;p&gt;Another case for &lt;code&gt;inline-block&lt;/code&gt;&amp;hellip;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>`console.dir` outputs an object&#39;s properties in a way that might be actually more useful than `conso</title>
-				<link>https://example.org/posts/3/</link>
+				<link>https://perals.xyz/posts/3/</link>
 				<pubDate>Wed, 01 Aug 2018 20:09:50 +0000</pubDate>
-				<guid>https://example.org/posts/3/</guid>
+				<guid>https://perals.xyz/posts/3/</guid>
 				<description>&lt;p&gt;&lt;code&gt;console.dir&lt;/code&gt; outputs an object&amp;rsquo;s properties in a way that might be actually more useful than &lt;code&gt;console.log&lt;/code&gt;:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://developer.mozilla.org/en-US/docs/Web/API/Console/dir&#34;&gt;https://developer.mozilla.org/en-US/docs/Web/API/Console/dir&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>You can pass any number of elements to `console.log`, not just one or two.</title>
-				<link>https://example.org/posts/2/</link>
+				<link>https://perals.xyz/posts/2/</link>
 				<pubDate>Wed, 01 Aug 2018 20:08:00 +0000</pubDate>
-				<guid>https://example.org/posts/2/</guid>
+				<guid>https://perals.xyz/posts/2/</guid>
 				<description>&lt;p&gt;You can pass any number of elements to &lt;code&gt;console.log&lt;/code&gt;, not just one or two.&lt;/p&gt;&#xA;&lt;p&gt;For example (within the app I&amp;rsquo;m writing in CoffeeScript):&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>You can import other (S)CSS files from the `node_modules` directory by using `~`.</title>
-				<link>https://example.org/posts/1/</link>
+				<link>https://perals.xyz/posts/1/</link>
 				<pubDate>Wed, 01 Aug 2018 20:05:41 +0000</pubDate>
-				<guid>https://example.org/posts/1/</guid>
+				<guid>https://perals.xyz/posts/1/</guid>
 				<description>&lt;p&gt;You can import other (S)CSS files from the &lt;code&gt;node_modules&lt;/code&gt; directory by using &lt;code&gt;~&lt;/code&gt;.&lt;/p&gt;&#xA;&lt;p&gt;For example:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;@import &amp;#34;~my-module/my-file.scss&amp;#34;;&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Where &lt;code&gt;my-module&lt;/code&gt; would be a module installed e.g. with npm or yarn.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>The JavaScript spread operator doesn&#39;t seem to work in CoffeeScript</title>
-				<link>https://example.org/posts/9/</link>
+				<link>https://perals.xyz/posts/9/</link>
 				<pubDate>Wed, 01 Aug 2018 20:02:40 +0000</pubDate>
-				<guid>https://example.org/posts/9/</guid>
+				<guid>https://perals.xyz/posts/9/</guid>
 				<description>&lt;p&gt;Using Gulp with browserSync 2.24.5, coffeeify 3.0.1 and coffescript 2.3.1.&lt;/p&gt;&#xA;&lt;p&gt;Documentation about the spread operator: &lt;a href=&#34;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax&#34;&gt;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>`NaN` and `undefined` don&#39;t seem to be allowed in pure JSON, but `null` is.</title>
-				<link>https://example.org/posts/4/</link>
+				<link>https://perals.xyz/posts/4/</link>
 				<pubDate>Wed, 01 Aug 2018 20:01:49 +0000</pubDate>
-				<guid>https://example.org/posts/4/</guid>
+				<guid>https://perals.xyz/posts/4/</guid>
 				<description>&lt;p&gt;&lt;code&gt;NaN&lt;/code&gt; and &lt;code&gt;undefined&lt;/code&gt; don&amp;rsquo;t seem to be allowed in pure JSON, but &lt;code&gt;null&lt;/code&gt; is.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Illustrator files can be imported into Sketch by changing their extension to `pdf`</title>
-				<link>https://example.org/posts/10/</link>
+				<link>https://perals.xyz/posts/10/</link>
 				<pubDate>Wed, 01 Aug 2018 19:59:31 +0000</pubDate>
-				<guid>https://example.org/posts/10/</guid>
+				<guid>https://perals.xyz/posts/10/</guid>
 				<description>&lt;p&gt;By changing an &lt;code&gt;ai&lt;/code&gt; file extension to &lt;code&gt;pdf&lt;/code&gt;, it is possible to import its content into a Sketch document by dragging the file into it. Not sure if &lt;em&gt;all&lt;/em&gt; the information is kept, but at least the vector elements are there.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Deploying a static site to Heroku</title>
-				<link>https://example.org/posts/5/</link>
+				<link>https://perals.xyz/posts/5/</link>
 				<pubDate>Wed, 01 Aug 2018 19:54:33 +0000</pubDate>
-				<guid>https://example.org/posts/5/</guid>
+				<guid>https://perals.xyz/posts/5/</guid>
 				<description>&lt;p&gt;Apparently Heroku is not meant to host static content, but it is possible. One way is to use the PHP buildpack (and probably other buildpacks that include servers like Apache or nginx). This approach requires to set a couple configuration files in place but still it was quite simple —and worked:&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>The JavaScript spread operator can be used instead of `Object.assign` to make Redux reducers more readable</title>
-				<link>https://example.org/posts/8/</link>
+				<link>https://perals.xyz/posts/8/</link>
 				<pubDate>Wed, 01 Aug 2018 19:54:04 +0000</pubDate>
-				<guid>https://example.org/posts/8/</guid>
+				<guid>https://perals.xyz/posts/8/</guid>
 				<description>&lt;p&gt;&lt;a href=&#34;https://redux.js.org/recipes/using-object-spread-operator&#34;&gt;https://redux.js.org/recipes/using-object-spread-operator&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Gatsby is not (just) a Jekyll equivalent</title>
-				<link>https://example.org/posts/7/</link>
+				<link>https://perals.xyz/posts/7/</link>
 				<pubDate>Wed, 01 Aug 2018 19:53:06 +0000</pubDate>
-				<guid>https://example.org/posts/7/</guid>
+				<guid>https://perals.xyz/posts/7/</guid>
 				<description>&lt;p&gt;For some reason I thought Gatsby was a sort of static site generator more or less like Jekyll, but it turned out to be something different, more about reading external data sources than static content files —something that, even assuming it could somehow fit my specific needs, it would probably be much more complex to do so.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Hugo is _really_ fast</title>
-				<link>https://example.org/posts/6/</link>
+				<link>https://perals.xyz/posts/6/</link>
 				<pubDate>Wed, 01 Aug 2018 19:52:39 +0000</pubDate>
-				<guid>https://example.org/posts/6/</guid>
+				<guid>https://perals.xyz/posts/6/</guid>
 				<description>&lt;p&gt;Hugo is yet another static site generator, pretty much like Jekyll. I wouldn&amp;rsquo;t say that build speed is the most important feature, but I have to admit that Hugo&amp;rsquo;s is quite impressive. My site is still rather small, but a development build is generated in 19ms and a production build in 116ms. It often leaves me waiting until I realise it has already finished.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>It is possible to cherry-pick from another Git repository</title>
-				<link>https://example.org/posts/16/</link>
+				<link>https://perals.xyz/posts/16/</link>
 				<pubDate>Wed, 01 Aug 2018 19:50:23 +0000</pubDate>
-				<guid>https://example.org/posts/16/</guid>
+				<guid>https://perals.xyz/posts/16/</guid>
 				<description>&lt;p&gt;Just that the other repository needs to be set as a remote.&lt;/p&gt;&#xA;&lt;p&gt;See &lt;a href=&#34;https://stackoverflow.com/questions/5120038/is-it-possible-to-cherry-pick-a-commit-from-another-git-repository&#34;&gt;https://stackoverflow.com/questions/5120038/is-it-possible-to-cherry-pick-a-commit-from-another-git-repository&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>It is possible to set subdomains under localhost</title>
-				<link>https://example.org/posts/15/</link>
+				<link>https://perals.xyz/posts/15/</link>
 				<pubDate>Wed, 01 Aug 2018 19:47:23 +0000</pubDate>
-				<guid>https://example.org/posts/15/</guid>
+				<guid>https://perals.xyz/posts/15/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Indentation-based vs fenced code blocks in Markdown</title>
-				<link>https://example.org/posts/14/</link>
+				<link>https://perals.xyz/posts/14/</link>
 				<pubDate>Sun, 29 Jul 2018 12:47:35 +0000</pubDate>
-				<guid>https://example.org/posts/14/</guid>
+				<guid>https://perals.xyz/posts/14/</guid>
 				<description>&lt;p&gt;So apparently there are (at least) two ways to add a code block in Markdown: either by indentation (which I find less convenient), or by using the triple-backtick (```) method that I am already used to (Gitlab, Github, Slack, Trello&amp;hellip;),. It seems that using triple tilde (~~~) may also be possible, at least in some implementations.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Django&#39;s `pre_save` signal</title>
-				<link>https://example.org/posts/12/</link>
+				<link>https://perals.xyz/posts/12/</link>
 				<pubDate>Sat, 28 Jul 2018 22:45:03 +0000</pubDate>
-				<guid>https://example.org/posts/12/</guid>
+				<guid>https://perals.xyz/posts/12/</guid>
 				<description>&lt;p&gt;I found it useful for adding custom &lt;code&gt;created_date&lt;/code&gt; and &lt;code&gt;modified_date&lt;/code&gt; fields to a model without overriding its &lt;em&gt;save&lt;/em&gt; method.&lt;/p&gt;&#xA;&lt;p&gt;I&amp;rsquo;d find a method-based syntax nicer, but it&amp;rsquo;s OK.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Django-markdown2 doesn&#39;t support fenced code blocks unless explicitly specified</title>
-				<link>https://example.org/posts/13/</link>
+				<link>https://perals.xyz/posts/13/</link>
 				<pubDate>Sat, 28 Jul 2018 22:44:53 +0000</pubDate>
-				<guid>https://example.org/posts/13/</guid>
+				<guid>https://perals.xyz/posts/13/</guid>
 				<description>&lt;p&gt;The feature has to be added as an extra feature in the template tag:&lt;/p&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;{{ some_text | markdown:&amp;#34;fenced-code-blocks&amp;#34; }}&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
 			</item>
 			<item>
 				<title>Django models don&#39;t seem to have built-in date fields</title>
-				<link>https://example.org/posts/11/</link>
+				<link>https://perals.xyz/posts/11/</link>
 				<pubDate>Sat, 28 Jul 2018 20:39:56 +0000</pubDate>
-				<guid>https://example.org/posts/11/</guid>
+				<guid>https://perals.xyz/posts/11/</guid>
 				<description>&lt;p&gt;They need to be added explicitly in the models.&lt;/p&gt;&#xA;&lt;p&gt;See for example:&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://stackoverflow.com/questions/3429878/automatic-creation-date-for-django-model-form-objects&#34;&gt;https://stackoverflow.com/questions/3429878/automatic-creation-date-for-django-model-form-objects&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2008-2009-freelancing/</link>
+				<link>https://perals.xyz/jobs/2008-2009-freelancing/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2008-2009-freelancing/</guid>
+				<guid>https://perals.xyz/jobs/2008-2009-freelancing/</guid>
 				<description>&lt;p&gt;My first paid work as a developer was a &lt;em&gt;WordPress&lt;/em&gt;-based website for a startup. I took care&#xA;of both design and development and wrote a custom theme from scratch.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2009-2010-abaden/</link>
+				<link>https://perals.xyz/jobs/2009-2010-abaden/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2009-2010-abaden/</guid>
+				<guid>https://perals.xyz/jobs/2009-2010-abaden/</guid>
 				<description>&lt;p&gt;I developed various &lt;em&gt;web-based and desktop applications&lt;/em&gt; for a dental clinic team to improve&#xA;their workflows in their daily tasks.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2010-2010-linka/</link>
+				<link>https://perals.xyz/jobs/2010-2010-linka/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2010-2010-linka/</guid>
+				<guid>https://perals.xyz/jobs/2010-2010-linka/</guid>
 				<description>&lt;p&gt;&#xA;I took care of the &lt;em&gt;implementation of HTML page layouts&lt;/em&gt; based on Photosop references, for various customers.&#xA;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2010-2012-cm/</link>
+				<link>https://perals.xyz/jobs/2010-2012-cm/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2010-2012-cm/</guid>
+				<guid>https://perals.xyz/jobs/2010-2012-cm/</guid>
 				<description>&lt;p&gt;Content Mind was a small Barcelona-based startup behind a health information portal (&lt;i&gt;Nos Cuidamos&lt;/i&gt;).&lt;/p&gt;&#xA;&lt;p&gt;I took care of the frontend layer of this portal, including te development of a quiz game and a nutrition tracking web app.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2012-2019-ixds/</link>
+				<link>https://perals.xyz/jobs/2012-2019-ixds/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2012-2019-ixds/</guid>
+				<guid>https://perals.xyz/jobs/2012-2019-ixds/</guid>
 				<description>&lt;p&gt;In 2012 I joined a small team of talented and innovative folks at the Interaction Design Studios (IXDS) in Berlin.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2019-nbt/</link>
+				<link>https://perals.xyz/jobs/2019-nbt/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2019-nbt/</guid>
+				<guid>https://perals.xyz/jobs/2019-nbt/</guid>
 				<description>&lt;p&gt;As a startup incubator, Next Big Thing brought me the chance to get involved in a variety of innovative projects across the whole development cycle —from prototyping to production.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title></title>
-				<link>https://example.org/jobs/2020-amazon/</link>
+				<link>https://perals.xyz/jobs/2020-amazon/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/jobs/2020-amazon/</guid>
+				<guid>https://perals.xyz/jobs/2020-amazon/</guid>
 				<description>&lt;p&gt;In 2020 I joined Amazon, where I contributed to the launch of the &lt;a href=&#34;https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-quick-setup.html&#34;&gt;AWS Systems Manager Quick Setup&lt;/a&gt; console.&lt;/p&gt;&#xA;&lt;p&gt;Since 2022 I am part of the team behind &lt;a href=&#34;https://cloudscape.design&#34;&gt;Cloudscape&lt;/a&gt;, the AWS design system.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Big Bother</title>
-				<link>https://example.org/projects/big-bother/</link>
+				<link>https://perals.xyz/projects/big-bother/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/big-bother/</guid>
+				<guid>https://perals.xyz/projects/big-bother/</guid>
 				<description>&lt;p&gt;&lt;em&gt;Big Bother&lt;/em&gt; (sic) is a generative sketch that features an eye on a large screen. This eye has the ability to mutate a little when it detects movement around: a new pupil appears to follow every “target”, with the aim to follow each watcher individually.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Colors of Twitter</title>
-				<link>https://example.org/projects/colors-of-twitter/</link>
+				<link>https://perals.xyz/projects/colors-of-twitter/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/colors-of-twitter/</guid>
+				<guid>https://perals.xyz/projects/colors-of-twitter/</guid>
 				<description>&lt;p&gt;Basically by combining Twitter feed data (100 million tweets and counting) with a language detector (together with some geometric post-processing, and lots of hours of coding), I was able to offer a quite detailed look at the language geography of the Twitter universe.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Doodlescript</title>
-				<link>https://example.org/projects/doodlescript/</link>
+				<link>https://perals.xyz/projects/doodlescript/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/doodlescript/</guid>
+				<guid>https://perals.xyz/projects/doodlescript/</guid>
 				<description>&lt;p&gt;How would computer programming look like if we could reinvent it now from the ground up?&lt;/p&gt;&#xA;&lt;p&gt;With this project I wanted to &lt;em&gt;radically question the way we program&lt;/em&gt;. Why do we type code at all? Maybe we could just use visual symbols. And then maybe we could even write programs by just doodling manual sketches that the computer would interpret and run for us —after all, computers should be getting smart enough to be able to interpret human language instead of the other way around.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Garbuix</title>
-				<link>https://example.org/projects/garbuix/</link>
+				<link>https://perals.xyz/projects/garbuix/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/garbuix/</guid>
+				<guid>https://perals.xyz/projects/garbuix/</guid>
 				<description>&lt;p&gt;Exploring diverse patterns in 2D particle systems, using Processing.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;img/garbuix-01.png&#34; alt=&#34;Garbuix sample output&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Garbuix (/gəɾβúʃ/) is the combination of a Processing sketch with a web-based user interface to explore visually interesting behaviours of 2D systems.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Spex</title>
-				<link>https://example.org/projects/spex/</link>
+				<link>https://perals.xyz/projects/spex/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/spex/</guid>
+				<guid>https://perals.xyz/projects/spex/</guid>
 				<description>&lt;p&gt;Spex is a tool to help interdisciplinary teams be aligned on design ideas. As part of a research project at IXDS, we developed a functional MVP of Spex in 12 work days.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Terra Cognita</title>
-				<link>https://example.org/projects/terra-cognita/</link>
+				<link>https://perals.xyz/projects/terra-cognita/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/terra-cognita/</guid>
+				<guid>https://perals.xyz/projects/terra-cognita/</guid>
 				<description>&lt;p&gt;As I moved to Berlin in 2012, I started tracking my movements and then wrote an OpenFrameworks app that let me &lt;em&gt;visualize my process of getting to know a new place&lt;/em&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>ZeroDivs</title>
-				<link>https://example.org/projects/zerodivs/</link>
+				<link>https://perals.xyz/projects/zerodivs/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>https://example.org/projects/zerodivs/</guid>
+				<guid>https://perals.xyz/projects/zerodivs/</guid>
 				<description>&lt;div&gt;&#xA;    &lt;img alt=&#34;Animation showing an illustration being created with ZeroDivs&#34; class=&#34;enlarge&#34; src=&#34;zerodivs-sample-03-x10.gif&#34; /&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;As a web developer I strive to write code that is semantic and concise. And CSS is an often underrated hero that can help you avoid unnecessary scripts and markup. But —just how far can it go?&lt;/p&gt;</description>
 			</item>
 	</channel>
