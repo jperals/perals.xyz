@@ -359,167 +359,167 @@ a:hover,
 }
 
 [data-changingtext]:not(.changing-text) > span:nth-child(1) {
-  transition-delay: 300ms;
+  transition-delay: 100ms;
 }
 
 .changing-text > span:nth-child(1) {
-  transition-delay: 6000ms;
+  transition-delay: 2000ms;
 }
 
 [data-changingtext]:not(.changing-text) > span:nth-child(2) {
-  transition-delay: 600ms;
+  transition-delay: 200ms;
 }
 
 .changing-text > span:nth-child(2) {
-  transition-delay: 5700ms;
+  transition-delay: 1900ms;
 }
 
 [data-changingtext]:not(.changing-text) > span:nth-child(3) {
-  transition-delay: 900ms;
-}
-
-.changing-text > span:nth-child(3) {
-  transition-delay: 5400ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(4) {
-  transition-delay: 1200ms;
-}
-
-.changing-text > span:nth-child(4) {
-  transition-delay: 5100ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(5) {
-  transition-delay: 1500ms;
-}
-
-.changing-text > span:nth-child(5) {
-  transition-delay: 4800ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(6) {
-  transition-delay: 1800ms;
-}
-
-.changing-text > span:nth-child(6) {
-  transition-delay: 4500ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(7) {
-  transition-delay: 2100ms;
-}
-
-.changing-text > span:nth-child(7) {
-  transition-delay: 4200ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(8) {
-  transition-delay: 2400ms;
-}
-
-.changing-text > span:nth-child(8) {
-  transition-delay: 3900ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(9) {
-  transition-delay: 2700ms;
-}
-
-.changing-text > span:nth-child(9) {
-  transition-delay: 3600ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(10) {
-  transition-delay: 3000ms;
-}
-
-.changing-text > span:nth-child(10) {
-  transition-delay: 3300ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(11) {
-  transition-delay: 3300ms;
-}
-
-.changing-text > span:nth-child(11) {
-  transition-delay: 3000ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(12) {
-  transition-delay: 3600ms;
-}
-
-.changing-text > span:nth-child(12) {
-  transition-delay: 2700ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(13) {
-  transition-delay: 3900ms;
-}
-
-.changing-text > span:nth-child(13) {
-  transition-delay: 2400ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(14) {
-  transition-delay: 4200ms;
-}
-
-.changing-text > span:nth-child(14) {
-  transition-delay: 2100ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(15) {
-  transition-delay: 4500ms;
-}
-
-.changing-text > span:nth-child(15) {
-  transition-delay: 1800ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(16) {
-  transition-delay: 4800ms;
-}
-
-.changing-text > span:nth-child(16) {
-  transition-delay: 1500ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(17) {
-  transition-delay: 5100ms;
-}
-
-.changing-text > span:nth-child(17) {
-  transition-delay: 1200ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(18) {
-  transition-delay: 5400ms;
-}
-
-.changing-text > span:nth-child(18) {
-  transition-delay: 900ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(19) {
-  transition-delay: 5700ms;
-}
-
-.changing-text > span:nth-child(19) {
-  transition-delay: 600ms;
-}
-
-[data-changingtext]:not(.changing-text) > span:nth-child(20) {
-  transition-delay: 6000ms;
-}
-
-.changing-text > span:nth-child(20) {
   transition-delay: 300ms;
 }
 
+.changing-text > span:nth-child(3) {
+  transition-delay: 1800ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(4) {
+  transition-delay: 400ms;
+}
+
+.changing-text > span:nth-child(4) {
+  transition-delay: 1700ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(5) {
+  transition-delay: 500ms;
+}
+
+.changing-text > span:nth-child(5) {
+  transition-delay: 1600ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(6) {
+  transition-delay: 600ms;
+}
+
+.changing-text > span:nth-child(6) {
+  transition-delay: 1500ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(7) {
+  transition-delay: 700ms;
+}
+
+.changing-text > span:nth-child(7) {
+  transition-delay: 1400ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(8) {
+  transition-delay: 800ms;
+}
+
+.changing-text > span:nth-child(8) {
+  transition-delay: 1300ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(9) {
+  transition-delay: 900ms;
+}
+
+.changing-text > span:nth-child(9) {
+  transition-delay: 1200ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(10) {
+  transition-delay: 1000ms;
+}
+
+.changing-text > span:nth-child(10) {
+  transition-delay: 1100ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(11) {
+  transition-delay: 1100ms;
+}
+
+.changing-text > span:nth-child(11) {
+  transition-delay: 1000ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(12) {
+  transition-delay: 1200ms;
+}
+
+.changing-text > span:nth-child(12) {
+  transition-delay: 900ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(13) {
+  transition-delay: 1300ms;
+}
+
+.changing-text > span:nth-child(13) {
+  transition-delay: 800ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(14) {
+  transition-delay: 1400ms;
+}
+
+.changing-text > span:nth-child(14) {
+  transition-delay: 700ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(15) {
+  transition-delay: 1500ms;
+}
+
+.changing-text > span:nth-child(15) {
+  transition-delay: 600ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(16) {
+  transition-delay: 1600ms;
+}
+
+.changing-text > span:nth-child(16) {
+  transition-delay: 500ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(17) {
+  transition-delay: 1700ms;
+}
+
+.changing-text > span:nth-child(17) {
+  transition-delay: 400ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(18) {
+  transition-delay: 1800ms;
+}
+
+.changing-text > span:nth-child(18) {
+  transition-delay: 300ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(19) {
+  transition-delay: 1900ms;
+}
+
+.changing-text > span:nth-child(19) {
+  transition-delay: 200ms;
+}
+
+[data-changingtext]:not(.changing-text) > span:nth-child(20) {
+  transition-delay: 2000ms;
+}
+
+.changing-text > span:nth-child(20) {
+  transition-delay: 100ms;
+}
+
 [data-changingtext]:not(.changing-text) > span:nth-child(21) {
-  transition-delay: 6300ms;
+  transition-delay: 2100ms;
 }
 
 .changing-text > span:nth-child(21) {
