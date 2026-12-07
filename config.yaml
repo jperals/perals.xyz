@@ -10,6 +10,7 @@ params:
     site_name: "perals.xyz"
     projects_url: "https://perals.xyz"
     linkedin_url: "https://linkedin.com/in/joanperalstresserra"
+    piwik_url: "https://130.61.138.166/matomo"
 
 menu:
   main:
